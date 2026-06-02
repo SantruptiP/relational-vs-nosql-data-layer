@@ -1,0 +1,192 @@
+{
+  "read_after_write": [
+    {
+      "test": 1,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 2,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 3,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 4,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 5,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 6,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 7,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 8,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 9,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 10,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 11,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 12,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 13,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 14,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 15,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 16,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 17,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 18,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 19,
+      "consistent": true,
+      "delay_ms": 0
+    },
+    {
+      "test": 20,
+      "consistent": true,
+      "delay_ms": 0
+    }
+  ],
+  "add_then_read": [
+    {
+      "test": 1,
+      "consistent": true
+    },
+    {
+      "test": 2,
+      "consistent": true
+    },
+    {
+      "test": 3,
+      "consistent": true
+    },
+    {
+      "test": 4,
+      "consistent": true
+    },
+    {
+      "test": 5,
+      "consistent": true
+    },
+    {
+      "test": 6,
+      "consistent": true
+    },
+    {
+      "test": 7,
+      "consistent": true
+    },
+    {
+      "test": 8,
+      "consistent": true
+    },
+    {
+      "test": 9,
+      "consistent": true
+    },
+    {
+      "test": 10,
+      "consistent": true
+    },
+    {
+      "test": 11,
+      "consistent": true
+    },
+    {
+      "test": 12,
+      "consistent": true
+    },
+    {
+      "test": 13,
+      "consistent": true
+    },
+    {
+      "test": 14,
+      "consistent": true
+    },
+    {
+      "test": 15,
+      "consistent": true
+    },
+    {
+      "test": 16,
+      "consistent": true
+    },
+    {
+      "test": 17,
+      "consistent": true
+    },
+    {
+      "test": 18,
+      "consistent": true
+    },
+    {
+      "test": 19,
+      "consistent": true
+    },
+    {
+      "test": 20,
+      "consistent": true
+    }
+  ],
+  "rapid_updates": [
+    {
+      "expected_items": 10,
+      "actual_items": 10
+    }
+  ]
+}

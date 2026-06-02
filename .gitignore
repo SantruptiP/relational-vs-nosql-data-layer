@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+
+# Secrets / keys
+*.pem
+*.key
+.env
+
+# Go
+bin/
+*.exe
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Archives
+*.zip

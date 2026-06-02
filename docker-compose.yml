@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: testpassword
+      MYSQL_DATABASE: ecommerce
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ptestpassword"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app-mysql:
+    build: ./src
+    ports:
+      - "8080:8080"
+    environment:
+      DB_BACKEND: mysql
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASS: testpassword
+      DB_NAME: ecommerce
+      PORT: "8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
